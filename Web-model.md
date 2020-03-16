@@ -1,1 +1,0 @@
-* [0.4 roadmap](https://github.com/Naeemo/web-model/wiki/0.4-roadmap)
